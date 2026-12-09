@@ -1,13 +1,806 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>LIXIS® — Make some meaning</title>
-      <link href="./src/output.css" rel="stylesheet">
-</head>
-<body>
+<!doctype html>
 
-    <script src="./script.js"></script>
-</body>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta content="#111113" name="theme-color" />
+    <meta
+      content="Lixis is an independent digital studio creating bold identities, thoughtful websites and memorable digital experiences."
+      name="description"
+    />
+    <title>LIXIS® — Make some meaning</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link crossorigin="" href="https://images.unsplash.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script
+      defer=""
+      src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/bundled/lenis.min.js"
+    ></script>
+    <script
+      defer=""
+      src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"
+    ></script>
+    <script
+      defer=""
+      src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"
+    ></script>
+    <link href="./src/output.css" rel="stylesheet" />
+    <script
+      defer=""
+      src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"
+    ></script>
+    <script defer="" src="script.js"></script>
+  </head>
+  <body class="page-home">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <div aria-hidden="true" class="reading-progress"><span></span></div>
+    <div aria-label="Loading Lixis" class="loader" id="loader" role="status">
+      <div class="loader-meta mono">
+        <span>LIXIS® / INDEPENDENT DIGITAL STUDIO</span
+        ><span id="loader-percent">00</span>
+      </div>
+      <div class="loader-center">
+        <span class="loader-logo"
+          >L<span>I</span>XIS<span class="loader-mark">✳</span></span
+        ><span class="loader-caption mono"
+          >GIVE THE GOOD IDEA A GOOD FORM.</span
+        >
+      </div>
+      <div class="loader-progress"><span id="loader-progress"></span></div>
+    </div>
+    <svg aria-hidden="true" class="svg-bank" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="icon-arrow" viewbox="0 0 24 24">
+        <path
+          d="M4 20 20 4M7 4h13v13"
+          fill="none"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="1.5"
+        ></path>
+      </symbol>
+      <symbol id="icon-long-arrow" viewbox="0 0 24 24">
+        <path
+          d="M3 12h17m-6-6 6 6-6 6"
+          fill="none"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="1.5"
+        ></path>
+      </symbol>
+      <symbol id="icon-spark" viewbox="0 0 100 100">
+        <path
+          d="M50 0 61 36 99 20 70 49 100 70 62 62 50 100 38 62 0 80 30 49 4 20 40 36Z"
+          fill="currentColor"
+        ></path>
+      </symbol>
+      <symbol id="icon-plus" viewbox="0 0 24 24">
+        <path
+          d="M12 4v16M4 12h16"
+          fill="none"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-width="1.5"
+        ></path>
+      </symbol>
+    </svg>
+    <header class="site-header" id="site-header">
+      <nav aria-label="Main navigation" class="nav-shell">
+        <a aria-label="Lixis home" class="brand" href="index.html"
+          ><span aria-hidden="true" class="brand-glyph">L</span
+          ><span class="brand-word">LIXIS<span>®</span></span></a
+        >
+        <span class="nav-note mono">IDEAS, MADE DISTINCT.</span>
+        <div class="nav-links" id="nav-links">
+          <a aria-current="page" class="is-active" href="index.html"
+            ><span>00</span> Home</a
+          >
+          <a class="" href="about.html"><span>01</span> Studio</a>
+          <a class="" href="services.html"><span>02</span> Capabilities</a>
+          <a class="" href="work.html"><span>03</span> Work</a>
+        </div>
+        <a class="nav-contact" href="contact.html"
+          >Start something <svg><use href="#icon-arrow"></use></svg
+        ></a>
+        <button
+          aria-controls="nav-links"
+          aria-expanded="false"
+          aria-label="Open navigation"
+          class="nav-toggle"
+          id="nav-toggle"
+        >
+          <i></i><i></i>
+        </button>
+      </nav>
+    </header>
+    <main id="main-content" tabindex="-1">
+      <section class="home-hero" id="top">
+        <canvas
+          aria-hidden="true"
+          class="signal-canvas"
+          id="signal-canvas"
+        ></canvas>
+        <div class="hero-topline mono">
+          <span>DESIGN × STRATEGY × TECHNOLOGY</span
+          ><span>AVAILABLE FOR SELECT PARTNERSHIPS / 2026</span>
+        </div>
+        <div class="hero-center">
+          <p class="hero-overline mono reveal">AN INDEPENDENT DIGITAL STUDIO</p>
+          <h1 class="hero-display">
+            <span class="hero-word hero-word-one">MAKE</span
+            ><span class="hero-word hero-word-two">SOME</span
+            ><span class="hero-word hero-word-three"
+              >MEANING<span class="hero-dot">.</span></span
+            >
+          </h1>
+          <div class="hero-annotation annotation-left mono">
+            L / 001<br />THE SIGNAL<br />IS YOURS.
+          </div>
+          <div class="hero-annotation annotation-right">
+            <svg aria-hidden="true" viewbox="0 0 100 100">
+              <use href="#icon-spark"></use></svg
+            ><span class="mono">GOOD IDEAS<br />HAVE A PULSE.</span>
+          </div>
+        </div>
+        <div class="hero-bottomline">
+          <p>
+            We create brands and digital experiences with a point of view —
+            built for businesses moving somewhere interesting.
+          </p>
+          <a class="scroll-cue" href="#selected-work"
+            ><span class="scroll-ring"
+              ><svg viewbox="0 0 24 24">
+                <path
+                  d="M12 3v17m-6-6 6 6 6-6"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                ></path></svg></span
+            ><span class="mono">SCROLL TO FIND YOUR FREQUENCY</span></a
+          >
+        </div>
+        <div class="hero-coordinates mono">23° / 90°<br />EVERYWHERE</div>
+        <div aria-hidden="true" class="hero-glyph-module" data-mini-glyph="">
+          <div class="hero-glyph-head mono">
+            <span>FIELD / 01</span><span>ACTIVE</span>
+          </div>
+          <div class="hero-glyph-dots"></div>
+          <div class="hero-glyph-foot mono">
+            <span>FORM × SIGNAL</span><span>49</span>
+          </div>
+        </div>
+      </section>
+      <section aria-label="Lixis values" class="signal-strip">
+        <div class="signal-strip-inner">
+          <span>CLARITY</span><b>✳</b><span>CHARACTER</span><b>✳</b
+          ><span>CONVICTION</span><b>✳</b><span>CLARITY</span><b>✳</b
+          ><span>CHARACTER</span><b>✳</b><span>CONVICTION</span><b>✳</b>
+        </div>
+      </section>
+      <section class="belief-section section-pad" id="top-belief">
+        <div class="section-rail mono reveal">
+          <span>01 — WHY LIXIS</span
+          ><span>THE WORLD DOESN’T NEED MORE OF THE SAME.</span>
+        </div>
+        <div class="belief-composition">
+          <span class="belief-side mono"
+            >A CREATIVE PARTNER<br />FOR WHAT’S NEXT</span
+          >
+          <h2 class="belief-heading reveal">
+            The world is full<br />of <em>content.</em><br />Let’s make<br /><span
+              >something felt.</span
+            >
+          </h2>
+          <p class="belief-foot reveal">
+            We combine thoughtful strategy, distinctive design and useful
+            technology to give ambitious ideas a shape people can recognise —
+            and remember.
+          </p>
+          <svg aria-hidden="true" class="belief-loop" viewbox="0 0 260 160">
+            <path
+              d="M10 96C-7 31 70 3 119 39s-4 100-45 72S93 7 166 25s100 74 51 106-90-24-35-53 73 5 73 30"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            ></path>
+          </svg>
+        </div>
+        <a class="page-link" href="about.html"
+          ><span>MORE ABOUT THE STUDIO</span
+          ><svg><use href="#icon-arrow"></use></svg
+        ></a>
+      </section>
+      <section class="kinetic-object-section" id="object-study">
+        <div class="kinetic-section-inner">
+          <div class="kinetic-section-top mono">
+            <span>CREATIVE CODE STUDY / 001</span
+            ><span>MOVE THE FORM. SCROLL IT THROUGH SPACE.</span>
+          </div>
+          <div class="kinetic-heading-wrap">
+            <p class="mono">A PROCEDURAL STUDY IN LIGHT AND MOTION</p>
+            <h2 class="kinetic-heading">FORM<br /><em>IN MOTION.</em></h2>
+          </div>
+          <div class="kinetic-model-stage" id="kinetic-model-stage">
+            <div
+              class="kinetic-model-card"
+              data-cursor="MOVE THE FORM"
+              id="kinetic-model-card"
+            >
+              <div
+                aria-hidden="true"
+                class="kinetic-model-fallback"
+                id="kinetic-model-fallback"
+              >
+                <span class="fallback-orbit"></span>
+                <span class="fallback-orbit fallback-orbit-b"></span>
+                <span class="fallback-core"></span>
+                <span class="fallback-label mono"
+                  >LIXIS / PROCEDURAL SCULPTURE</span
+                >
+              </div>
+              <canvas
+                aria-label="Interactive procedural 3D sculpture"
+                class="kinetic-model-canvas"
+                id="kinetic-model-canvas"
+              ></canvas>
+              <span class="kinetic-model-frame-label mono"
+                >CUSTOM GLSL GEOMETRY / POINTER AND SCROLL REACTIVE</span
+              >
+            </div>
+            <span class="kinetic-orbit-label orbit-label-a mono"
+              >01 / FORM</span
+            >
+            <span class="kinetic-orbit-label orbit-label-b mono"
+              >02 / MOVEMENT</span
+            >
+            <span class="kinetic-orbit-label orbit-label-c mono"
+              >03 / PERCEPTION</span
+            >
+          </div>
+          <div class="kinetic-section-bottom">
+            <p>
+              A procedural torus-knot sculpture is generated directly in
+              Three.js and shaded with custom GLSL. Move your pointer to
+              influence its rotation and surface color, then scroll to send the
+              sculpture through its own space and out of view.
+            </p>
+            <span class="kinetic-credit mono"
+              >HTML / CSS / JAVASCRIPT / THREE.JS / GLSL</span
+            >
+          </div>
+        </div>
+      </section>
+      <section class="pigment-section section-pad" id="pigment-field">
+        <canvas
+          aria-hidden="true"
+          class="pigment-canvas"
+          id="pigment-canvas"
+        ></canvas>
+        <div aria-hidden="true" class="pigment-grain"></div>
+        <div class="section-rail mono reveal">
+          <span>NEW / THE MATERIAL OF IDEAS</span
+          ><span>CONTROL MEETS HAPPY ACCIDENT.</span>
+        </div>
+        <div class="pigment-content">
+          <p class="mono reveal">THE CREATIVE TENSION</p>
+          <h2 class="pigment-heading vertical-reveal">
+            <span class="pigment-word">PRECISION</span
+            ><span class="pigment-word pigment-word-accent">MEETS</span
+            ><span class="pigment-word pigment-word-final">FEELING.</span>
+          </h2>
+          <div class="pigment-foot">
+            <p class="reveal">
+              A good system creates room for surprise. We bring structure to the
+              thinking, then let the right details breathe, bleed and come
+              alive.
+            </p>
+            <a class="page-link reveal" href="creative-development.html"
+              ><span>EXPLORE CREATIVE DEVELOPMENT</span
+              ><svg><use href="#icon-arrow"></use></svg
+            ></a>
+          </div>
+        </div>
+        <span class="pigment-caption mono"
+          >AMBIENT PIGMENT FIELD / GLSL STUDY 002</span
+        >
+      </section>
+      <section class="selected-work section-pad" id="selected-work">
+        <div class="section-rail mono reveal">
+          <span>02 — SELECTED WORK</span><span>LESS SHOWREEL. MORE PROOF.</span>
+        </div>
+        <div class="work-intro">
+          <h2 class="section-heading reveal">
+            A few things<br />we’ve <em>put out there.</em>
+          </h2>
+          <a class="page-link reveal" href="work.html"
+            ><span>VIEW ALL PROJECTS</span
+            ><svg><use href="#icon-arrow"></use></svg
+          ></a>
+        </div>
+        <div class="project-mosaic">
+          <a
+            class="project project-tall reveal"
+            data-cursor="VIEW PROJECT"
+            href="work.html#noma"
+          >
+            <div class="project-media media-red halftone-surface">
+              <img
+                alt="Coral fragrance bottle used as a product identity study"
+                decoding="async"
+                fetchpriority="high"
+                loading="eager"
+                sizes="(max-width: 700px) 100vw, 70vw"
+                src="https://images.unsplash.com/photo-1666621630026-862eea07236c?auto=format&amp;fit=crop&amp;w=3840&amp;q=90"
+                srcset="
+                  https://images.unsplash.com/photo-1666621630026-862eea07236c?auto=format&amp;fit=crop&amp;w=1920&amp;q=90 1920w,
+                  https://images.unsplash.com/photo-1666621630026-862eea07236c?auto=format&amp;fit=crop&amp;w=3840&amp;q=90 3840w
+                "
+              /><span class="project-counter mono">P—01 / 2025</span
+              ><span class="project-open"
+                ><svg><use href="#icon-arrow"></use></svg
+              ></span>
+            </div>
+            <div class="project-info">
+              <div>
+                <h3>NOMA®</h3>
+                <p>Making movement mean more.</p>
+              </div>
+              <span class="mono">BRAND / CAMPAIGN</span>
+            </div>
+          </a>
+          <a
+            class="project project-wide reveal"
+            data-cursor="VIEW PROJECT"
+            href="work.html#offscript"
+          >
+            <div class="project-media media-lilac halftone-surface">
+              <img
+                alt="Contemporary interior and considered object styling"
+                decoding="async"
+                loading="lazy"
+                sizes="(max-width: 700px) 100vw, 70vw"
+                src="https://images.unsplash.com/photo-1770158369096-65641624fb2a?auto=format&amp;fit=crop&amp;w=3840&amp;q=90"
+                srcset="
+                  https://images.unsplash.com/photo-1770158369096-65641624fb2a?auto=format&amp;fit=crop&amp;w=1920&amp;q=90 1920w,
+                  https://images.unsplash.com/photo-1770158369096-65641624fb2a?auto=format&amp;fit=crop&amp;w=3840&amp;q=90 3840w
+                "
+              /><span class="project-counter mono">P—02 / 2025</span
+              ><span class="project-open"
+                ><svg><use href="#icon-arrow"></use></svg
+              ></span>
+            </div>
+            <div class="project-info">
+              <div>
+                <h3>OFFSCRIPT</h3>
+                <p>A new home for considered objects.</p>
+              </div>
+              <span class="mono">DIGITAL / E-COMMERCE</span>
+            </div>
+          </a>
+          <a
+            class="project project-small reveal"
+            data-cursor="VIEW PROJECT"
+            href="work.html#goodside"
+          >
+            <div class="project-media media-blue halftone-surface">
+              <img
+                alt="Colorful fresh ingredients arranged for a food brand"
+                decoding="async"
+                loading="lazy"
+                sizes="(max-width: 700px) 100vw, 70vw"
+                src="https://images.unsplash.com/photo-1597958792579-bd3517df6399?auto=format&amp;fit=crop&amp;w=3840&amp;q=90"
+                srcset="
+                  https://images.unsplash.com/photo-1597958792579-bd3517df6399?auto=format&amp;fit=crop&amp;w=1920&amp;q=90 1920w,
+                  https://images.unsplash.com/photo-1597958792579-bd3517df6399?auto=format&amp;fit=crop&amp;w=3840&amp;q=90 3840w
+                "
+              /><span class="project-counter mono">P—03 / 2024</span
+              ><span class="project-open"
+                ><svg><use href="#icon-arrow"></use></svg
+              ></span>
+            </div>
+            <div class="project-info">
+              <div>
+                <h3>GOODSIDE</h3>
+                <p>Better choices, brighter energy.</p>
+              </div>
+              <span class="mono">STRATEGY / IDENTITY</span>
+            </div>
+          </a>
+          <div class="mosaic-note reveal">
+            <span class="note-symbol">✳</span>
+            <p>Good work should look like nobody else could have made it.</p>
+            <span class="mono">A SMALL STUDIO BELIEF / NO. 03</span>
+          </div>
+        </div>
+        <p class="project-disclaimer mono">
+          CONCEPT EXAMPLES SHOWN — PROJECT NAMES AND CASE STUDIES ARE
+          PLACEHOLDERS.
+        </p>
+      </section>
+      <section class="service-index section-pad" id="services">
+        <div class="section-rail mono reveal">
+          <span>03 — WHAT WE DO</span><span>THOUGHT, THEN FORM.</span>
+        </div>
+        <div class="service-index-head">
+          <h2 class="section-heading reveal">
+            Useful ideas.<br /><em>Unusual outcomes.</em>
+          </h2>
+          <p class="reveal">
+            One connected practice across the things that make a brand matter.
+          </p>
+        </div>
+        <div class="service-list">
+          <a class="service-entry reveal" href="services.html#identity"
+            ><span class="mono">01</span>
+            <h3>Brand systems</h3>
+            <span class="service-small"
+              >Strategy / Identity / Art direction</span
+            ><svg><use href="#icon-arrow"></use></svg
+          ></a>
+          <a class="service-entry reveal" href="services.html#digital"
+            ><span class="mono">02</span>
+            <h3>Digital spaces</h3>
+            <span class="service-small">Web / Product / E-commerce</span
+            ><svg><use href="#icon-arrow"></use></svg
+          ></a>
+          <a class="service-entry reveal" href="services.html#motion"
+            ><span class="mono">03</span>
+            <h3>Moving ideas</h3>
+            <span class="service-small">Motion / Creative code / Campaigns</span
+            ><svg><use href="#icon-arrow"></use></svg
+          ></a>
+        </div>
+        <a class="page-link" href="services.html"
+          ><span>EXPLORE CAPABILITIES</span
+          ><svg><use href="#icon-arrow"></use></svg
+        ></a>
+      </section>
+      <section class="principles section-pad">
+        <div class="section-rail mono reveal">
+          <span>04 — OUR POINT OF VIEW</span
+          ><span>SMALL BY CHOICE. SHARP BY PRACTICE.</span>
+        </div>
+        <div class="principle-grid">
+          <div class="principle-label reveal">
+            <span class="mono">THE LIXIS CODE</span
+            ><span class="principle-star">✳</span>
+          </div>
+          <article class="principle-card principle-one reveal">
+            <span class="mono">01 / THINK CLEAR</span>
+            <h3>Less noise.<br />More meaning.</h3>
+            <p>
+              We find the one true thing worth saying, then say it with purpose.
+            </p>
+          </article>
+          <article class="principle-card principle-two reveal">
+            <span class="mono">02 / MAKE BOLD</span>
+            <h3>Distinct<br />by design.</h3>
+            <p>
+              Safe work is easy to forget. We look for the brave, useful answer.
+            </p>
+          </article>
+          <article class="principle-card principle-three reveal">
+            <span class="mono">03 / STAY HUMAN</span>
+            <h3>Good people.<br />Good process.</h3>
+            <p>
+              Open collaboration, honest decisions and detail without the drama.
+            </p>
+          </article>
+          <article class="principle-card principle-four reveal">
+            <span class="mono">04 / KEEP MOVING</span>
+            <h3>Built to<br />go somewhere.</h3>
+            <p>
+              We make things practical, adaptable and ready for the next
+              chapter.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      \n
+      <section class="journal-preview section-pad">
+        <div class="section-rail mono">
+          <span>FIELD NOTES / FROM THE STUDIO</span
+          ><span>THOUGHTS IN PROGRESS.</span>
+        </div>
+        <div class="journal-preview-layout">
+          <div class="journal-preview-title">
+            <span class="mono">A FEW THINGS WE’VE BEEN THINKING ABOUT</span>
+            <h2>Not everything<br />starts with a <em>pixel.</em></h2>
+            <a class="page-link" href="journal.html"
+              ><span>READ THE JOURNAL</span
+              ><svg><use href="#icon-arrow"></use></svg
+            ></a>
+          </div>
+          <a
+            class="journal-feature halftone-surface"
+            data-cursor="READ NOTE"
+            href="field-notes.html"
+            ><img
+              alt="Creative workstation with a digital design study"
+              decoding="async"
+              loading="lazy"
+              src="assets/lixis-studio-atmosphere-4k.jpg"
+            /><span class="journal-feature-meta mono halftone-surface"
+              >FIELD NOTE 001 / 06 MIN READ</span
+            ><span class="journal-feature-title halftone-surface"
+              >The value of a little friction <b>↗</b></span
+            ></a
+          >
+        </div>
+      </section>
+      <section class="practice-section section-pad" id="practice">
+        <div class="section-rail mono reveal">
+          <span>06 — THE PRACTICE</span
+          ><span>HOW AN IDEA BECOMES A THING.</span>
+        </div>
+        <div class="practice-intro">
+          <h2 class="section-heading reveal">
+            From a sharp<br />question to <em>real impact.</em>
+          </h2>
+          <p class="reveal">
+            A good process is not a straightjacket. It is a shared rhythm that
+            keeps the work ambitious, useful and moving.
+          </p>
+        </div>
+        <div class="practice-timeline">
+          <article class="practice-step reveal">
+            <span class="practice-index mono">01 / LISTEN</span>
+            <div class="practice-marker"><i></i></div>
+            <h3>Find the real question.</h3>
+            <p>
+              Get close to the challenge, the audience and the thing that makes
+              this opportunity different.
+            </p>
+          </article>
+          <article class="practice-step reveal">
+            <span class="practice-index mono">02 / FRAME</span>
+            <div class="practice-marker"><i></i></div>
+            <h3>Choose a direction.</h3>
+            <p>
+              Turn insight into a focused strategy, a useful point of view and a
+              clear creative premise.
+            </p>
+          </article>
+          <article class="practice-step reveal">
+            <span class="practice-index mono">03 / MAKE</span>
+            <div class="practice-marker"><i></i></div>
+            <h3>Build the experience.</h3>
+            <p>
+              Explore the possibilities, test the details and refine until the
+              whole thing feels unmistakable.
+            </p>
+          </article>
+          <article class="practice-step reveal">
+            <span class="practice-index mono">04 / MOVE</span>
+            <div class="practice-marker"><i></i></div>
+            <h3>Put it into the world.</h3>
+            <p>
+              Launch with confidence, learn from real use and keep making the
+              experience stronger.
+            </p>
+          </article>
+        </div>
+      </section>
+      <section class="studio-wall section-pad" id="studio-wall">
+        <div class="section-rail mono reveal">
+          <span>07 — INSIDE THE WORK</span
+          ><span>THOUGHTS, MATERIALS, PEOPLE.</span>
+        </div>
+        <div class="studio-wall-grid">
+          <figure
+            class="studio-wall-image wall-image-tall reveal halftone-surface"
+          >
+            <img
+              alt="Creative team working together around a studio table"
+              decoding="async"
+              loading="lazy"
+              sizes="(max-width: 700px) 100vw, 70vw"
+              src="https://images.unsplash.com/photo-1784434597704-4f85599e70c1?auto=format&amp;fit=crop&amp;w=3840&amp;q=90"
+              srcset="
+                https://images.unsplash.com/photo-1784434597704-4f85599e70c1?auto=format&amp;fit=crop&amp;w=1920&amp;q=90 1920w,
+                https://images.unsplash.com/photo-1784434597704-4f85599e70c1?auto=format&amp;fit=crop&amp;w=3840&amp;q=90 3840w
+              "
+            />
+            <figcaption class="mono">COLLABORATION / 001</figcaption>
+          </figure>
+          <div class="studio-wall-note reveal">
+            <span class="mono">A STUDIO IS A WAY OF LOOKING.</span>
+            <p>
+              We collect references, challenge assumptions and connect dots that
+              did not look connected at first.
+            </p>
+            <span class="wall-note-mark">✳</span>
+          </div>
+          <figure
+            class="studio-wall-image wall-image-wide reveal halftone-surface"
+          >
+            <img
+              alt="Brand direction board with graphic and material samples"
+              decoding="async"
+              loading="lazy"
+              sizes="(max-width: 700px) 100vw, 70vw"
+              src="https://images.unsplash.com/photo-1746021535489-00edc5efb203?auto=format&amp;fit=crop&amp;w=3840&amp;q=90"
+              srcset="
+                https://images.unsplash.com/photo-1746021535489-00edc5efb203?auto=format&amp;fit=crop&amp;w=1920&amp;q=90 1920w,
+                https://images.unsplash.com/photo-1746021535489-00edc5efb203?auto=format&amp;fit=crop&amp;w=3840&amp;q=90 3840w
+              "
+            />
+            <figcaption class="mono">DIRECTION / 002</figcaption>
+          </figure>
+          <figure
+            class="studio-wall-image wall-image-small reveal halftone-surface"
+          >
+            <img
+              alt="Contemporary architecture at blue hour"
+              decoding="async"
+              loading="lazy"
+              sizes="(max-width: 700px) 100vw, 70vw"
+              src="https://images.unsplash.com/photo-1754494977459-f5bf1acf0689?auto=format&amp;fit=crop&amp;w=3840&amp;q=90"
+              srcset="
+                https://images.unsplash.com/photo-1754494977459-f5bf1acf0689?auto=format&amp;fit=crop&amp;w=1920&amp;q=90 1920w,
+                https://images.unsplash.com/photo-1754494977459-f5bf1acf0689?auto=format&amp;fit=crop&amp;w=3840&amp;q=90 3840w
+              "
+            />
+            <figcaption class="mono">CONTEXT / 003</figcaption>
+          </figure>
+        </div>
+      </section>
+      <section class="sector-index section-pad" id="sectors">
+        <div class="section-rail mono reveal">
+          <span>08 — WHERE WE PLAY</span
+          ><span>DIFFERENT WORLDS. SHARED CURIOSITY.</span>
+        </div>
+        <p class="sector-lede mono reveal">
+          WE LIKE COMPLEXITY. WE LIKE PEOPLE. WE LIKE WHAT’S NEXT.
+        </p>
+        <div class="sector-list">
+          <div class="sector-row reveal">
+            <span class="mono">01</span>
+            <h3>Culture<span> / </span>Media</h3>
+            <b>↗</b>
+          </div>
+          <div class="sector-row reveal">
+            <span class="mono">02</span>
+            <h3>Objects<span> / </span>Spaces</h3>
+            <b>↗</b>
+          </div>
+          <div class="sector-row reveal">
+            <span class="mono">03</span>
+            <h3>Food<span> / </span>Hospitality</h3>
+            <b>↗</b>
+          </div>
+          <div class="sector-row reveal">
+            <span class="mono">04</span>
+            <h3>Technology<span> / </span>Products</h3>
+            <b>↗</b>
+          </div>
+          <div class="sector-row reveal">
+            <span class="mono">05</span>
+            <h3>Wellbeing<span> / </span>Lifestyle</h3>
+            <b>↗</b>
+          </div>
+        </div>
+        <p class="sector-foot mono">NOT A NICHE. A POINT OF VIEW.</p>
+      </section>
+      <section class="home-faq section-pad" id="home-faq">
+        <div class="section-rail mono reveal">
+          <span>09 — GOOD QUESTIONS</span
+          ><span>A FEW THINGS YOU MAY BE WONDERING.</span>
+        </div>
+        <div class="home-faq-layout">
+          <h2 class="section-heading reveal">
+            A good place<br />to <em>start.</em>
+          </h2>
+          <div class="home-faq-list">
+            <details class="reveal">
+              <summary>
+                What kind of clients do you work with?<span>＋</span>
+              </summary>
+              <p>
+                We partner with startups, independent founders and established
+                teams who want a more considered digital presence. The best fit
+                is shared curiosity and a real ambition to improve something.
+              </p>
+            </details>
+            <details class="reveal">
+              <summary>
+                Can you handle strategy and development?<span>＋</span>
+              </summary>
+              <p>
+                Yes. Lixis brings brand thinking, design and development into
+                one connected process, and can also join a project for a focused
+                discipline.
+              </p>
+            </details>
+            <details class="reveal">
+              <summary>
+                Do you work with teams outside your location?<span>＋</span>
+              </summary>
+              <p>
+                Yes. The studio is designed to collaborate remotely with
+                partners across locations, with clear communication and
+                structured project milestones.
+              </p>
+            </details>
+            <details class="reveal">
+              <summary>How do we get started?<span>＋</span></summary>
+              <p>
+                Send a short note through the contact page. A rough brief is
+                enough to begin a conversation about goals, timing and fit.
+              </p>
+            </details>
+            <a class="page-link" href="faqs.html"
+              ><span>MORE FREQUENTLY ASKED QUESTIONS</span
+              ><svg><use href="#icon-arrow"></use></svg
+            ></a>
+          </div>
+        </div>
+      </section>
+      <section class="home-contact section-pad" id="contact">
+        <div class="section-rail mono">
+          <span>05 — YOUR MOVE</span><span>OPEN FOR SELECT PARTNERSHIPS</span>
+        </div>
+        <a class="home-contact-link" href="contact.html"
+          ><span>GOT A GOOD<br />ONE?</span
+          ><span class="contact-circle"
+            ><svg><use href="#icon-arrow"></use></svg></span
+          ><span class="home-contact-last"
+            >LET’S GIVE IT<br />A FORM<span>.</span></span
+          ></a
+        >
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-main">
+        <a class="brand footer-brand" href="index.html"
+          ><span aria-hidden="true" class="brand-glyph">L</span
+          ><span class="brand-word">LIXIS<span>®</span></span></a
+        >
+        <p class="footer-phrase">
+          A little less ordinary.<br />A lot more intentional.
+        </p>
+        <div class="footer-contact">
+          <span class="mono">HAVE A GOOD ONE IN MIND?</span
+          ><a href="contact.html"
+            >Let’s talk <svg><use href="#icon-arrow"></use></svg
+          ></a>
+        </div>
+      </div>
+      <div class="footer-more mono">
+        <span>EXPLORE LIXIS</span
+        ><a href="brand-strategy.html">Brand strategy</a
+        ><a href="digital-experiences.html">Digital experiences</a
+        ><a href="creative-development.html">Creative development</a
+        ><a href="commerce.html">Commerce</a><a href="journal.html">Journal</a
+        ><a href="faqs.html">FAQs</a><a href="careers.html">Careers</a>
+      </div>
+      <div class="footer-bottom mono">
+        <span>© <span id="year"></span> LIXIS STUDIO</span
+        ><span>INDEPENDENT BY DESIGN.</span>
+        <div>
+          <a href="https://www.instagram.com/" rel="noreferrer" target="_blank"
+            >IG ↗</a
+          ><a href="https://www.linkedin.com/" rel="noreferrer" target="_blank"
+            >IN ↗</a
+          ><a href="#top">TOP ↑</a>
+        </div>
+      </div>
+    </footer>
+    <div aria-hidden="true" class="cursor-dot" id="cursor-dot"></div>
+    <div aria-hidden="true" class="cursor-ring" id="cursor-ring">
+      <span id="cursor-caption">EXPLORE ↗</span>
+    </div>
+
+
+
+    <h1 class="bg-red-500
+    ">hello</h1>
+  </body>
 </html>
