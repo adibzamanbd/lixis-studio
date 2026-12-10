@@ -1,349 +1,103 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#111113" />
-    <meta
-      name="description"
-      content="Explore Lixis studio capabilities: brand strategy, digital experiences, creative development and commerce."
-    />
-    <title>Capabilities — LIXIS®</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
-    <script
-      defer
-      src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/bundled/lenis.min.js"
-    ></script>
-    <script
-      defer
-      src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"
-    ></script>
-    <script
-      defer
-      src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"
-    ></script>
-    <link href="./src/output.css" rel="stylesheet" />
-    <link href="./styles.css" rel="stylesheet" />
-    <script defer src="./script.js"></script>
-  </head>
-  <body class="page-services">
-    <a class="skip-link" href="#main-content">Skip to content</a>
-    <div aria-hidden="true" class="reading-progress"><span></span></div>
-    <svg aria-hidden="true" class="svg-bank" xmlns="http://www.w3.org/2000/svg">
-      <symbol id="icon-arrow" viewBox="0 0 24 24">
-        <path
-          d="M4 20 20 4M7 4h13v13"
-          fill="none"
-          stroke="currentColor"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          stroke-width="1.5"
-        />
-      </symbol>
-      <symbol id="icon-long-arrow" viewBox="0 0 24 24">
-        <path
-          d="M3 12h17m-6-6 6 6-6 6"
-          fill="none"
-          stroke="currentColor"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          stroke-width="1.5"
-        />
-      </symbol>
-      <symbol id="icon-spark" viewBox="0 0 100 100">
-        <path
-          d="M50 0 61 36 99 20 70 49 100 70 62 62 50 100 38 62 0 80 30 49 4 20 40 36Z"
-          fill="currentColor"
-        />
-      </symbol>
-    </svg>
-    <header class="site-header" id="site-header">
-      <nav aria-label="Main navigation" class="nav-shell">
-        <a aria-label="Lixis home" class="brand" href="index.html"
-          ><span aria-hidden="true" class="brand-glyph">L</span
-          ><span class="brand-word">LIXIS<span>®</span></span></a
-        >
-        <span class="nav-note mono">IDEAS, MADE DISTINCT.</span>
-        <div class="nav-links" id="nav-links">
-          <a href="index.html"><span>00</span> Home</a
-          ><a href="about.html"><span>01</span> Studio</a
-          ><a aria-current="page" class="is-active" href="services.html"
-            ><span>02</span> Capabilities</a
-          ><a href="work.html"><span>03</span> Work</a>
-        </div>
-        <a class="nav-contact" href="contact.html"
-          >Start something <svg><use href="#icon-arrow" /></svg
-        ></a>
-        <button
-          aria-controls="nav-links"
-          aria-expanded="false"
-          aria-label="Open navigation"
-          class="nav-toggle"
-          id="nav-toggle"
-        >
-          <i></i><i></i>
-        </button>
-      </nav>
-    </header>
-    <main id="main-content" tabindex="-1">
-      <section class="services-hero section-pad" id="top">
-        <div class="section-rail mono">
-          <span>02 / WHAT WE DO</span><span>THINK CLEARLY. MAKE BOLDLY.</span>
-        </div>
-        <p class="inner-kicker mono reveal">
-          STRATEGY MEETS CREATIVE TECHNOLOGY
-        </p>
-        <h1 class="inner-display reveal">
-          GOOD THINKING.<br /><span>BETTER MAKING.</span>
-        </h1>
-        <div class="services-hero-bottom">
-          <p>
-            We bring the right people, ideas and tools together to make brands
-            more meaningful — and digital experiences more memorable.
-          </p>
-          <div class="services-hero-index mono">
-            <strong>04</strong><span>CORE<br />CAPABILITIES</span>
-          </div>
-        </div>
-      </section>
-      <section class="services-intro section-pad">
-        <div class="section-rail mono">
-          <span>01 / OUR APPROACH</span
-          ><span>ONE CONNECTED CREATIVE PRACTICE.</span>
-        </div>
-        <div class="services-intro-grid">
-          <span class="vertical-note mono"
-            >FROM FIRST THOUGHT TO FINAL DETAIL ↘</span
-          >
-          <div>
-            <h2 class="reveal">
-              We don’t believe in <em>off-the-shelf answers.</em> We build the
-              right solution for the thing you’re trying to change.
-            </h2>
-            <p class="reveal">
-              Some projects need a sharper story. Others need a new identity, a
-              better platform or a completely different way to connect. We shape
-              the work around the opportunity, not a preset package.
-            </p>
-          </div>
-        </div>
-      </section>
-      <section class="capability-list section-pad">
-        <div class="section-rail mono">
-          <span>02 / THE CAPABILITIES</span><span>IDEAS INTO EXPERIENCES.</span>
-        </div>
-        <div class="capability-heading">
-          <h2 class="reveal">What we<br />bring to it.</h2>
-          <p>
-            Four connected disciplines. One thoughtful team. Built to move your
-            business forward.
-          </p>
-        </div>
-        <div class="capability-grid">
-          <article class="capability-card">
-            <div class="capability-card-top mono">
-              <b>01 — THINK</b><span class="capability-card-symbol">↗</span>
-            </div>
-            <div>
-              <h3>Brand strategy<br />& identity</h3>
-              <p>
-                Positioning, naming, verbal identity and visual systems that
-                make your difference clear and consistent.
-              </p>
-            </div>
-            <div class="capability-card-foot">
-              <span>FOUNDATION / DIRECTION</span
-              ><a href="brand-strategy.html"
-                >Explore capability <svg><use href="#icon-arrow" /></svg
-              ></a>
-            </div>
-          </article>
-          <article class="capability-card">
-            <div class="capability-card-top mono">
-              <b>02 — CONNECT</b><span class="capability-card-symbol">✳</span>
-            </div>
-            <div>
-              <h3>Digital<br />experiences</h3>
-              <p>
-                Websites and digital products designed around real people,
-                useful journeys and purposeful interactions.
-              </p>
-            </div>
-            <div class="capability-card-foot">
-              <span>UX / UI / EXPERIENCE</span
-              ><a href="digital-experiences.html"
-                >Explore capability <svg><use href="#icon-arrow" /></svg
-              ></a>
-            </div>
-          </article>
-          <article class="capability-card">
-            <div class="capability-card-top mono">
-              <b>03 — MAKE</b><span class="capability-card-symbol">⌘</span>
-            </div>
-            <div>
-              <h3>Creative<br />development</h3>
-              <p>
-                Front-end craft, motion and technology that bring ambitious
-                ideas to life with precision and personality.
-              </p>
-            </div>
-            <div class="capability-card-foot">
-              <span>DEVELOPMENT / MOTION</span
-              ><a href="creative-development.html"
-                >Explore capability <svg><use href="#icon-arrow" /></svg
-              ></a>
-            </div>
-          </article>
-          <article class="capability-card">
-            <div class="capability-card-top mono">
-              <b>04 — GROW</b><span class="capability-card-symbol">◎</span>
-            </div>
-            <div>
-              <h3>Commerce<br />& growth</h3>
-              <p>
-                Connected commerce experiences and practical digital foundations
-                that help good businesses grow.
-              </p>
-            </div>
-            <div class="capability-card-foot">
-              <span>COMMERCE / OPTIMISATION</span
-              ><a href="commerce.html"
-                >Explore capability <svg><use href="#icon-arrow" /></svg
-              ></a>
-            </div>
-          </article>
-        </div>
-      </section>
-      <section class="services-image-split">
-        <figure>
-          <img
-            src="./assets/brand-moodboard.webp"
-            alt="A carefully arranged creative brand moodboard"
-            loading="lazy"
-            decoding="async"
-          />
-          <figcaption>THE DETAILS MAKE THE DIFFERENCE / FIG. 02</figcaption>
-        </figure>
-        <div class="services-image-copy">
-          <span class="mono">GOOD WORK IS NEVER ONE-DIMENSIONAL.</span>
-          <div>
-            <h2 class="reveal">
-              A strong idea deserves <em>strong execution.</em>
-            </h2>
-            <p>
-              We connect the strategic and the expressive, the practical and the
-              unexpected. The result feels considered at every touchpoint —
-              because it is.
-            </p>
-          </div>
-          <a class="page-link" href="work.html"
-            ><span>EXPLORE SELECTED WORK</span
-            ><svg><use href="#icon-arrow" /></svg
-          ></a>
-        </div>
-      </section>
-      <section class="process-section section-pad">
-        <div class="section-rail mono">
-          <span>03 / HOW WE WORK</span><span>OPEN MINDS. CLEAR STEPS.</span>
-        </div>
-        <div class="capability-heading">
-          <h2 class="reveal">A process<br />with purpose.</h2>
-          <p>
-            Enough structure to keep things moving. Enough curiosity to let the
-            best idea emerge.
-          </p>
-        </div>
-        <div class="process-list">
-          <article class="process-step">
-            <span>STEP / 01</span>
-            <h3>Listen & understand</h3>
-            <p>
-              We get close to your goals, audience, challenges and ambitions
-              before defining the opportunity.
-            </p>
-          </article>
-          <article class="process-step">
-            <span>STEP / 02</span>
-            <h3>Find the signal</h3>
-            <p>
-              We turn research and conversation into a clear direction, shared
-              priorities and a strong creative idea.
-            </p>
-          </article>
-          <article class="process-step">
-            <span>STEP / 03</span>
-            <h3>Make & refine</h3>
-            <p>
-              We design, prototype and build with care, keeping you involved and
-              the details moving forward.
-            </p>
-          </article>
-          <article class="process-step">
-            <span>STEP / 04</span>
-            <h3>Launch & evolve</h3>
-            <p>
-              We help bring the work into the world, learn from what happens and
-              identify what comes next.
-            </p>
-          </article>
-        </div>
-      </section>
-      <section class="services-cta section-pad">
-        <div class="section-rail mono">
-          <span>04 / YOUR NEXT MOVE</span><span>LET’S MAKE IT MATTER.</span>
-        </div>
-        <div class="services-cta-inner">
-          <h2 class="reveal">Have a good<br />challenge? <em>Good.</em></h2>
-          <a class="page-link" href="contact.html"
-            ><span>TELL US ABOUT IT</span><svg><use href="#icon-arrow" /></svg
-          ></a>
-        </div>
-      </section>
-    </main>
-    <footer class="site-footer">
-      <div class="footer-main">
-        <a class="brand footer-brand" href="index.html"
-          ><span aria-hidden="true" class="brand-glyph">L</span
-          ><span class="brand-word">LIXIS<span>®</span></span></a
-        >
-        <p class="footer-phrase">
-          A little less ordinary.<br />A lot more intentional.
-        </p>
-        <div class="footer-contact">
-          <span class="mono">HAVE A GOOD ONE IN MIND?</span
-          ><a href="contact.html"
-            >Let’s talk <svg><use href="#icon-arrow" /></svg
-          ></a>
-        </div>
-      </div>
-      <div class="footer-more mono">
-        <span>EXPLORE LIXIS</span
-        ><a href="brand-strategy.html">Brand strategy</a
-        ><a href="digital-experiences.html">Digital experiences</a
-        ><a href="creative-development.html">Creative development</a
-        ><a href="commerce.html">Commerce</a><a href="journal.html">Journal</a
-        ><a href="faqs.html">FAQs</a><a href="careers.html">Careers</a>
-      </div>
-      <div class="footer-bottom mono">
-        <span>© <span id="year"></span> LIXIS STUDIO</span
-        ><span>INDEPENDENT BY DESIGN.</span>
-        <div>
-          <a href="https://www.instagram.com/" rel="noreferrer" target="_blank"
-            >IG ↗</a
-          ><a href="https://www.linkedin.com/" rel="noreferrer" target="_blank"
-            >IN ↗</a
-          ><a href="#top">TOP ↑</a>
-        </div>
-      </div>
-    </footer>
-    <div aria-hidden="true" class="cursor-dot" id="cursor-dot"></div>
-    <div aria-hidden="true" class="cursor-ring" id="cursor-ring">
-      <span id="cursor-caption">EXPLORE ↗</span>
-    </div>
-  </body>
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="#111113" name="theme-color"/>
+<meta content="Lixis is an independent digital studio creating bold identities, thoughtful websites and memorable digital experiences." name="description"/>
+<title>Capabilities — LIXIS®</title>
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link crossorigin="" href="https://images.unsplash.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<script defer="" src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/bundled/lenis.min.js"></script>
+<script defer="" src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script defer="" src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<link href="styles.css" rel="stylesheet"/>
+<script defer="" src="script.js"></script>
+</head>
+<body class="page-services">
+<a class="skip-link" href="#main-content">Skip to content</a>
+<div aria-hidden="true" class="reading-progress"><span></span></div>
+<svg aria-hidden="true" class="svg-bank" xmlns="http://www.w3.org/2000/svg">
+<symbol id="icon-arrow" viewbox="0 0 24 24"><path d="M4 20 20 4M7 4h13v13" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path></symbol>
+<symbol id="icon-long-arrow" viewbox="0 0 24 24"><path d="M3 12h17m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path></symbol>
+<symbol id="icon-spark" viewbox="0 0 100 100"><path d="M50 0 61 36 99 20 70 49 100 70 62 62 50 100 38 62 0 80 30 49 4 20 40 36Z" fill="currentColor"></path></symbol>
+<symbol id="icon-plus" viewbox="0 0 24 24"><path d="M12 4v16M4 12h16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"></path></symbol>
+</svg>
+<header class="site-header" id="site-header">
+<nav aria-label="Main navigation" class="nav-shell">
+<a aria-label="Lixis home" class="brand" href="index.html"><span aria-hidden="true" class="brand-glyph">L</span><span class="brand-word">LIXIS<span>®</span></span></a>
+<span class="nav-note mono">IDEAS, MADE DISTINCT.</span>
+<div class="nav-links" id="nav-links">
+<a class="" href="index.html"><span>00</span> Home</a>
+<a class="" href="about.html"><span>01</span> Studio</a>
+<a aria-current="page" class="is-active" href="services.html"><span>02</span> Capabilities</a>
+<a class="" href="work.html"><span>03</span> Work</a>
+</div>
+<a class="nav-contact" href="contact.html">Start something <svg><use href="#icon-arrow"></use></svg></a>
+<button aria-controls="nav-links" aria-expanded="false" aria-label="Open navigation" class="nav-toggle" id="nav-toggle"><i></i><i></i></button>
+</nav>
+</header>
+<main id="main-content" tabindex="-1">
+<section class="inner-hero services-hero section-pad" id="top">
+<div class="section-rail mono"><span>02 / CAPABILITIES</span><span>CONNECTED THINKING. DISTINCT DISCIPLINES.</span></div>
+<p class="inner-kicker mono reveal">FROM THE FIRST QUESTION TO THE FINAL PIXEL</p>
+<h1 class="inner-display reveal">WE MAKE<br/><span>IDEAS</span><br/>USEFUL.</h1>
+<div class="services-hero-note"><span class="note-cross">✳</span><p>We bring strategy, design and technology together so every part of your brand pulls in the same direction.</p></div>
+</section>
+<section class="capability-detail detail-brand section-pad" id="identity">
+<div class="detail-topline mono"><span>CAPABILITY / 01</span><span>POSITIONING → IDENTITY</span></div>
+<div class="detail-body">
+<div class="detail-number">01</div><div class="detail-content"><h2>Give your<br/>brand a <em>point of view.</em></h2><p>We find the meaning at the heart of your business and turn it into a coherent world—one people can recognise in a second and remember for longer.</p><div class="tag-board"><span>Brand strategy</span><span>Naming</span><span>Visual identity</span><span>Art direction</span><span>Design systems</span><span>Guidelines</span></div></div>
+</div>
+</section>
+<section class="services-photo-band halftone-surface"><img alt="Colorful visual identity and graphic design experimentation" decoding="async" fetchpriority="high" loading="eager" sizes="(max-width: 700px) 100vw, 70vw" src="https://images.unsplash.com/photo-1746021535489-00edc5efb203?auto=format&amp;fit=crop&amp;w=3840&amp;q=90" srcset="https://images.unsplash.com/photo-1746021535489-00edc5efb203?auto=format&amp;fit=crop&amp;w=1920&amp;q=90 1920w, https://images.unsplash.com/photo-1746021535489-00edc5efb203?auto=format&amp;fit=crop&amp;w=3840&amp;q=90 3840w"/><span class="mono">FORM FOLLOWS THE IDEA / NOT THE OTHER WAY AROUND</span></section>
+<section class="capability-detail detail-digital section-pad" id="digital">
+<div class="detail-topline mono"><span>CAPABILITY / 02</span><span>EXPERIENCE → CONNECTION</span></div>
+<div class="detail-body">
+<div class="detail-number">02</div><div class="detail-content"><h2>Build a digital<br/>place worth <em>staying in.</em></h2><p>We design and build useful, expressive digital spaces. Fast, accessible and intentional experiences that serve the people using them—and the business behind them.</p><div class="tag-board"><span>Web design</span><span>UX / UI</span><span>Development</span><span>E-commerce</span><span>Digital products</span><span>Content design</span></div></div>
+</div>
+</section>
+<section class="capability-detail detail-motion section-pad" id="motion">
+<div class="detail-topline mono"><span>CAPABILITY / 03</span><span>MOTION → MEMORY</span></div>
+<div class="detail-body">
+<div class="detail-number">03</div><div class="detail-content"><h2>Make the moment<br/><em>move.</em></h2><p>Motion, interaction and creative code give a good idea another dimension. We use technology when it adds feeling, clarity or a reason to explore.</p><div class="tag-board"><span>Motion systems</span><span>Creative code</span><span>Interactive campaigns</span><span>3D direction</span><span>Launch content</span></div></div>
+</div>
+</section>
+<section class="process-section section-pad">
+<div class="section-rail mono"><span>HOW WE GET THERE</span><span>FOUR MOVES. ONE SHARED GOAL.</span></div>
+<div class="process-track">
+<article><span class="mono">01 / LISTEN</span><h3>Find the real question.</h3><p>Understand the challenge, the people and the opportunity.</p></article>
+<article><span class="mono">02 / FRAME</span><h3>Choose a clear direction.</h3><p>Turn insight into a focused strategy and a strong idea.</p></article>
+<article><span class="mono">03 / MAKE</span><h3>Build the experience.</h3><p>Explore, test, refine and sweat the meaningful details.</p></article>
+<article><span class="mono">04 / MOVE</span><h3>Put it into the world.</h3><p>Launch with confidence, learn, and keep making it better.</p></article>
+</div>
+</section>
+<section class="services-bottom-cta section-pad"><p class="mono">HAVE A CHALLENGE THAT DOESN’T FIT A BOX?</p><h2>Good. We like<br/><em>interesting problems.</em></h2><a class="page-link" href="contact.html"><span>LET’S TALK ABOUT IT</span><svg><use href="#icon-arrow"></use></svg></a></section>
+<section class="service-detail-directory section-pad">
+<div class="section-rail mono"><span>GO DEEPER</span><span>THE DISCIPLINES BEHIND THE WORK.</span></div>
+<div class="directory-list">
+<a href="brand-strategy.html"><span class="mono">01</span><strong>Brand strategy &amp; identity</strong><span>Positioning, naming, systems</span><b>↗</b></a>
+<a href="digital-experiences.html"><span class="mono">02</span><strong>Digital experiences</strong><span>Websites, UX and products</span><b>↗</b></a>
+<a href="creative-development.html"><span class="mono">03</span><strong>Creative development</strong><span>Motion, code and 3D</span><b>↗</b></a>
+<a href="commerce.html"><span class="mono">04</span><strong>Commerce experiences</strong><span>Stores, systems and journeys</span><b>↗</b></a>
+<a href="research-strategy.html"><span class="mono">05</span><strong>Research &amp; direction</strong><span>Insight, audits and roadmaps</span><b>↗</b></a>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="footer-main">
+<a class="brand footer-brand" href="index.html"><span aria-hidden="true" class="brand-glyph">L</span><span class="brand-word">LIXIS<span>®</span></span></a>
+<p class="footer-phrase">A little less ordinary.<br/>A lot more intentional.</p>
+<div class="footer-contact"><span class="mono">HAVE A GOOD ONE IN MIND?</span><a href="contact.html">Let’s talk <svg><use href="#icon-arrow"></use></svg></a></div>
+</div>
+<div class="footer-more mono"><span>EXPLORE LIXIS</span><a href="brand-strategy.html">Brand strategy</a><a href="digital-experiences.html">Digital experiences</a><a href="creative-development.html">Creative development</a><a href="commerce.html">Commerce</a><a href="journal.html">Journal</a><a href="faqs.html">FAQs</a><a href="careers.html">Careers</a></div>
+<div class="footer-bottom mono"><span>© <span id="year"></span> LIXIS STUDIO</span><span>INDEPENDENT BY DESIGN.</span><div><a href="https://www.instagram.com/" rel="noreferrer" target="_blank">IG ↗</a><a href="https://www.linkedin.com/" rel="noreferrer" target="_blank">IN ↗</a><a href="#top">TOP ↑</a></div></div>
+</footer>
+<div aria-hidden="true" class="cursor-dot" id="cursor-dot"></div>
+<div aria-hidden="true" class="cursor-ring" id="cursor-ring"><span id="cursor-caption">EXPLORE ↗</span></div>
+</body>
 </html>

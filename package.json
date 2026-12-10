@@ -1,6 +1,14 @@
 {
-  "dependencies": {
-    "@tailwindcss/cli": "^4.3.5",
-    "tailwindcss": "^4.3.5"
+  "name": "lixis-studio-clean",
+  "version": "3.1.0",
+  "private": true,
+  "description": "17-page Lixis studio site with accessible navigation, robust cross-page warmup, smooth scrolling and procedural WebGL visuals",
+  "scripts": {
+    "build": "tailwindcss -i ./src/tailwind.css -o ./dist/styles.css --minify",
+    "watch": "tailwindcss -i ./src/tailwind.css -o ./dist/styles.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^4.1.0",
+    "@tailwindcss/cli": "^4.1.0"
   }
 }
