@@ -1,0 +1,82 @@
+<!doctype html>
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="#111113" name="theme-color"/>
+<meta content="Lixis is an independent digital studio creating bold identities, thoughtful websites and memorable digital experiences." name="description"/>
+<title>Contact — LIXIS®</title>
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<script defer="" src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/bundled/lenis.min.js"></script>
+<script defer="" src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script defer="" src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<link href="styles.css" rel="stylesheet"/>
+<script defer="" src="script.js"></script>
+</head>
+<body class="page-contact">
+<a class="skip-link" href="#main-content">Skip to content</a>
+<div aria-hidden="true" class="reading-progress"><span></span></div>
+<svg aria-hidden="true" class="svg-bank" xmlns="http://www.w3.org/2000/svg">
+<symbol id="icon-arrow" viewbox="0 0 24 24"><path d="M4 20 20 4M7 4h13v13" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path></symbol>
+<symbol id="icon-long-arrow" viewbox="0 0 24 24"><path d="M3 12h17m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path></symbol>
+<symbol id="icon-spark" viewbox="0 0 100 100"><path d="M50 0 61 36 99 20 70 49 100 70 62 62 50 100 38 62 0 80 30 49 4 20 40 36Z" fill="currentColor"></path></symbol>
+<symbol id="icon-plus" viewbox="0 0 24 24"><path d="M12 4v16M4 12h16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"></path></symbol>
+</svg>
+<header class="site-header" id="site-header">
+<nav aria-label="Main navigation" class="nav-shell">
+<a aria-label="Lixis home" class="brand" href="index.html"><span aria-hidden="true" class="brand-glyph">L</span><span class="brand-word">LIXIS<span>®</span></span></a>
+<span class="nav-note mono">IDEAS, MADE DISTINCT.</span>
+<div class="nav-links" id="nav-links">
+<a class="" href="index.html"><span>00</span> Home</a>
+<a class="" href="about.html"><span>01</span> Studio</a>
+<a class="" href="services.html"><span>02</span> Capabilities</a>
+<a class="" href="work.html"><span>03</span> Work</a>
+</div>
+<a aria-current="page" class="nav-contact" href="contact.html">Start something <svg><use href="#icon-arrow"></use></svg></a>
+<button aria-controls="nav-links" aria-expanded="false" aria-label="Open navigation" class="nav-toggle" id="nav-toggle"><i></i><i></i></button>
+</nav>
+</header>
+<main id="main-content" tabindex="-1">
+<section class="contact-hero section-pad" id="top">
+<div class="section-rail mono"><span>04 / CONTACT</span><span>NO DECK NEEDED TO SAY HELLO.</span></div>
+<p class="inner-kicker mono reveal">THE FIRST STEP IS A MESSAGE</p>
+<h1 class="contact-display reveal">LET’S<br/>START<br/><em>SOMETHING.</em></h1>
+<div class="contact-hero-foot"><p>Bring the early thought, the complicated challenge, or the thing you can’t stop sketching. We’re listening.</p><a class="contact-email" href="mailto:hello@lixis.studio">hello@lixis.studio <svg><use href="#icon-arrow"></use></svg></a></div>
+</section>
+<section class="contact-workbench section-pad">
+<div class="workbench-intro"><span class="mono">THE PROJECT DESK / 001</span><h2>Tell us what<br/>you’re <em>thinking.</em></h2><p>These details help us start in the right place. Nothing needs to be perfectly figured out yet.</p><div class="availability"><span class="availability-dot"></span><span class="mono">CURRENTLY OPEN TO SELECT PROJECTS</span></div></div>
+<form class="contact-form" id="contact-form">
+<label for="name">YOUR NAME <span>*</span><input autocomplete="name" id="name" name="name" placeholder="What should we call you?" required=""/></label>
+<label for="email">EMAIL ADDRESS <span>*</span><input autocomplete="email" id="email" name="email" placeholder="you@yourcompany.com" required="" type="email"/></label>
+<label for="company">COMPANY / BRAND<input autocomplete="organization" id="company" name="company" placeholder="The name on the door"/></label>
+<label for="project-type">WHAT ARE WE MAKING? <span>*</span><select id="project-type" name="project" required=""><option value="">Choose a starting point</option><option>Brand strategy &amp; identity</option><option>Website or digital product</option><option>Campaign, motion or interaction</option><option>A bit of everything</option><option>Not quite sure yet</option></select></label>
+<label for="budget">PROJECT RANGE<select id="budget" name="budget"><option value="">Still working it out</option><option>Under $2,500</option><option>$2,500–$5,000</option><option>$5,000–$10,000</option><option>$10,000+</option></select></label>
+<label for="message">A LITTLE ABOUT THE PROJECT <span>*</span><textarea id="message" name="message" placeholder="What are you trying to make happen?" required="" rows="4"></textarea></label>
+<button class="submit-button" type="submit"><span>CREATE EMAIL &amp; SEND BRIEF</span><svg><use href="#icon-arrow"></use></svg></button>
+<p aria-live="polite" class="form-note mono" id="form-note">THIS OPENS YOUR EMAIL APP WITH THE BRIEF PREPARED. NO DATA IS STORED BY THIS TEMPLATE.</p>
+</form>
+</section>
+<section class="contact-alternatives section-pad">
+<div><span class="mono">JUST SAY HI</span><a href="mailto:hello@lixis.studio">hello@lixis.studio <svg><use href="#icon-arrow"></use></svg></a></div>
+<div><span class="mono">GOOD WORK TRAVELS</span><p>Independent studio<br/>Available worldwide</p></div>
+<div><span class="mono">SOCIAL CORNERS</span><p><a href="https://www.instagram.com/" rel="noreferrer" target="_blank">Instagram ↗</a><br/><a href="https://www.linkedin.com/" rel="noreferrer" target="_blank">LinkedIn ↗</a></p></div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="footer-main">
+<a class="brand footer-brand" href="index.html"><span aria-hidden="true" class="brand-glyph">L</span><span class="brand-word">LIXIS<span>®</span></span></a>
+<p class="footer-phrase">A little less ordinary.<br/>A lot more intentional.</p>
+<div class="footer-contact"><span class="mono">HAVE A GOOD ONE IN MIND?</span><a href="contact.html">Let’s talk <svg><use href="#icon-arrow"></use></svg></a></div>
+</div>
+<div class="footer-more mono"><span>EXPLORE LIXIS</span><a href="brand-strategy.html">Brand strategy</a><a href="digital-experiences.html">Digital experiences</a><a href="creative-development.html">Creative development</a><a href="commerce.html">Commerce</a><a href="journal.html">Journal</a><a href="faqs.html">FAQs</a><a href="careers.html">Careers</a></div>
+<div class="footer-bottom mono"><span>© <span id="year"></span> LIXIS STUDIO</span><span>INDEPENDENT BY DESIGN.</span><div><a href="https://www.instagram.com/" rel="noreferrer" target="_blank">IG ↗</a><a href="https://www.linkedin.com/" rel="noreferrer" target="_blank">IN ↗</a><a href="#top">TOP ↑</a></div></div>
+</footer>
+<div aria-hidden="true" class="cursor-dot" id="cursor-dot"></div>
+<div aria-hidden="true" class="cursor-ring" id="cursor-ring"><span id="cursor-caption">EXPLORE ↗</span></div>
+</body>
+</html>
